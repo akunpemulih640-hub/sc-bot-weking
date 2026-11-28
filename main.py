@@ -82,7 +82,7 @@ def parse_admin_ids(raw_val: str, fallback: list[int]) -> list[int]:
     return ids if ids else fallback
 
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9029195174:AAEddUSfcPnVwEoIYcuvKIdWAUvLdoGNw9E")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9029195174:AAFmUR_bRFvcPmYFvHPzisUU1f0s4sCgj_c")
 ADMINS = parse_admin_ids(os.environ.get("ADMINS", ""), [7584406374])
 ENV_TW_BASE_URL = os.environ.get("TW_BASE_URL", "https://thirdwave.im").strip()
 ENV_TW_API_KEY = os.environ.get("TW_API_KEY", "").strip()
