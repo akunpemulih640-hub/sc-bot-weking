@@ -1,0 +1,32 @@
+[
+    {
+        "name": "tw_device",
+        "value": "6fcb79e0b771f1145f28b43cbfcc2591",
+        "domain": "thirdwave.im",
+        "hostOnly": true,
+        "path": "/",
+        "secure": true,
+        "httpOnly": true,
+        "sameSite": "lax",
+        "session": false,
+        "firstPartyDomain": "",
+        "partitionKey": null,
+        "expirationDate": 1830255552.868,
+        "storeId": null
+    },
+    {
+        "name": "tw_session",
+        "value": "Dy_E0jL2VGryMxb91aAhH5Qs-sl9LsBmkicW3q0Gdzc",
+        "domain": "thirdwave.im",
+        "hostOnly": true,
+        "path": "/",
+        "secure": true,
+        "httpOnly": true,
+        "sameSite": "lax",
+        "session": false,
+        "firstPartyDomain": "",
+        "partitionKey": null,
+        "expirationDate": 1795910352.321,
+        "storeId": null
+    }
+]
